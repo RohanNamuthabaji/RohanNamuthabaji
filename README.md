@@ -1,16 +1,21 @@
 ## Hi there 👋
 
-<!--
-**RohanNamuthabaji/RohanNamuthabaji** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Rohan Namuthabaji, a B.Tech Computer Science Engineering student at SR University.
 
-Here are some ideas to get you started:
+I enjoy building software, solving algorithmic problems, and exploring new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m currently working on improving my Data Structures & Algorithms skills and building development projects.
+
+I’m currently intrested to learn AI/ML, Cloud Computing, and Cybersecurity.
+
+I’m looking to collaborate on open-source projects and software development projects.
+
+Ask me about Java, Python, DSA, Web Development, and MySQL.
+
+How to reach me: GitHub messages / LinkedIn
+
+Projects:
+
+Pronouns: He/Him
+
+Fun fact:I enjoy solving coding problems on LeetCode and GeeksforGeeks.
